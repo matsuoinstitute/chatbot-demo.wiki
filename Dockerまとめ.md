@@ -1,3 +1,5 @@
+![image](https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/9bf52c21-2705-4e15-b19d-c22ec5767fb7)
+
 # インストール方法
 
 READMEより再掲
