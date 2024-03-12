@@ -1,7 +1,4 @@
-![image](https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/aeac7a50-240b-418f-bb30-74c1c7175a97)
-
 ![image](https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/95922c7a-46f7-412b-a332-7a0ce73e1c60)
-
 
 # コマンド
 
