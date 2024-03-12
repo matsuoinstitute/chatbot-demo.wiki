@@ -1,6 +1,9 @@
 # 概要
 
-# インストール方法（READMEより再掲）
+# インストール方法
+
+READMEより再掲
+
 > 参考リンク
 >
 > - [【入門】Docker Desktop とは何ができるの？インストールと使い方](https://www.kagoya.jp/howto/cloud/container/dockerdesktop/)
