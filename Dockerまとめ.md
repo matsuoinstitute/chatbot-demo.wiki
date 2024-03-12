@@ -1,5 +1,3 @@
-![image](https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/9bf52c21-2705-4e15-b19d-c22ec5767fb7)
-
 ![image](https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/e69a5266-863f-4fae-bb4a-6794921a7d55)
 
 
