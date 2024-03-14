@@ -87,8 +87,6 @@ Docker Compose は、複数のコンテナをまとめて扱えるツールで�
 # 公式ドキュメント
 - [Get Docker](https://docs.docker.com/get-docker/)
 
-┗ 
-
 - [Docker Getting Started Tutorial](https://github.com/docker/getting-started/tree/6190776cb618b1eb3cfb21e207eefde511d13449)
 
   ┗ 公式のGithubレポジトリ。内容が網羅されている。
