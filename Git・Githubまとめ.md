@@ -173,3 +173,11 @@ git push origin feature/xxxが成功すると、Githubの「Pull requests」で�
 <img width="1272" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/63db6f17-8b97-4a19-ad2a-dccd5b871447">
 
 </details>
+
+続いて、このような画面になるかと思います。タイトルやイシューの紐付けなどを行い、PRを完成させましょう！
+
+<img width="1279" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/66918b56-762b-4cb2-b899-caf12be5160a">
+
+この時点で、まだ完成していない、このブランチでやるタスクがもう少しある、という場合は、ドラフト状態でPRを作っておきましょう
+
+<img width="931" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/a6a40be7-933b-4664-b583-1637aef84efb">
