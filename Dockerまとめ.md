@@ -91,6 +91,7 @@ Docker Compose は、複数のコンテナをまとめて扱えるツールで�
 
 - [Docker Getting Started Tutorial](https://github.com/docker/getting-started/tree/6190776cb618b1eb3cfb21e207eefde511d13449)
 
-┗ 公式のGithubレポジトリ。内容が網羅されている。
-┗ [和訳された記事（Qiita）](https://qiita.com/Michinosuke/items/5778e0d9e9c04038903c)
+  ┗ 公式のGithubレポジトリ。内容が網羅されている。
+
+  ┗ [和訳された記事（Qiita）](https://qiita.com/Michinosuke/items/5778e0d9e9c04038903c)
 
