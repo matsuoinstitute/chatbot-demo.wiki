@@ -24,6 +24,25 @@
 
 これらのコマンドを積極的に活用し、Gitの効率的な運用を心がけましょう。
 
+## 3. コマンド活用例
+### 本レポジトリを手元の環境に持ってきて、作業用のブランチに切り分けたい時
+
+```sh
+git clone https://github.com/matsuoinstitute/chatbot-demo
+git switch -c feature/xxx
+```
+
+xxxの部分は、このブランチでの主な作業内容を英語で書きましょう（例：新たにLangchainを導入したい→feature/add_langchainなど）
+
+### ローカルで作業した内容をリモートにpushしたい時
+
+```sh
+git add -u or {特定のファイル} or .
+git commit -m "作業内容"
+git push origin feature/xxx
+```
+
+
 # イシュー（issue）
 ## 1. イシューとは
 
