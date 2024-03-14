@@ -85,7 +85,9 @@ Docker-composeを使えば、開発環境の構築が簡単になり、複数人
 Docker Compose は、複数のコンテナをまとめて扱えるツールです。これらのコマンドを覚えておくと、開発環境の構築やアプリケーションのデプロイが容易になります。
 
 # 公式ドキュメント
-- [Get Docker](https://docs.docker.com/get-docker/)
+- [Docker-docs-ja](https://docs.docker.jp/get-started/overview.html)
+
+  ┗ 公式リファレンス。コマンドに関するドキュメントは[こちら](https://docs.docker.jp/engine/reference/index.html)から
 
 - [Docker Getting Started Tutorial](https://github.com/docker/getting-started/tree/6190776cb618b1eb3cfb21e207eefde511d13449)
 
