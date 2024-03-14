@@ -166,7 +166,9 @@ git push origin feature/xxxが成功すると、Githubの「Pull requests」で�
 <img width="1337" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/f6bf1ee3-f863-4415-ad4e-3ca51f33262c">
 
 <details>
-<summary>表示されない時</summary>
+<summary>上記のような画面が表示されない時</summary>
+---
+
 「New pull request」から、自分のブランチを選択し、「Create pull request」をしましょう。
 <img width="1300" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/736e0436-a9ec-498d-a6e1-95746dcad476">
 <img width="1272" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/63db6f17-8b97-4a19-ad2a-dccd5b871447">
