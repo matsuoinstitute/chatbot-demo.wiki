@@ -185,3 +185,14 @@ git push origin feature/xxxが成功すると、Githubの「Pull requests」で�
 作業が終わったら...
 
 <img width="930" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/e3a69024-20e7-4791-b80d-eff44a84c43f">
+
+
+# 公式ドキュメント
+
+- [Reference](https://git-scm.com/docs)
+
+  ┗ 公式リファレンス。コマンドに関して疑問点があったら、こちらを参照してください。
+
+- [Getting started with Git](https://docs.github.com/en/get-started/getting-started-with-git)
+
+  ┗ 公式のチュートリアル。Webブラウザ上で動作するインタラクティブな教材なため、手軽に学ぶことができる。
