@@ -154,7 +154,7 @@ git push origin feature/xxx
 
 「作業内容」は、このコミットでやったことが見た人に伝わるような内容にしましょう。
 
-参考記事：
+コミットメッセージに関する参考記事：
 
 - [Gitのコミットメッセージの書き方｜Qiita](https://qiita.com/itosho/items/9565c6ad2ffc24c09364)
 - [Gitのコミットメッセージの書き方（2023年ver.）｜Zenn](https://zenn.dev/itosho/articles/git-commit-message-2023)
