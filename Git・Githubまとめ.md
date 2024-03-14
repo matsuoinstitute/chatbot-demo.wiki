@@ -182,4 +182,6 @@ git push origin feature/xxxが成功すると、Githubの「Pull requests」で�
 
 <img width="931" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/a6a40be7-933b-4664-b583-1637aef84efb">
 
+作業が終わったら...
+
 <img width="930" alt="image" src="https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/e3a69024-20e7-4791-b80d-eff44a84c43f">
