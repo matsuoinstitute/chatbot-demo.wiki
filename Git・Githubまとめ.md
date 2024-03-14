@@ -1,5 +1,7 @@
 ![image](https://github.com/matsuoinstitute/chatbot-demo/assets/86289417/95922c7a-46f7-412b-a332-7a0ce73e1c60)
 
+このページの最後に本課題の開発でのGitの使用例を載せているので、そちらもご覧ください。
+
 # コマンド
 
 ## 1. MUSTで覚えておくべきコマンド
@@ -23,24 +25,6 @@
 - `git remote add <リモート名> <リポジトリURL>`: 新しいリモートリポジトリを登録します。
 
 これらのコマンドを積極的に活用し、Gitの効率的な運用を心がけましょう。
-
-## 3. コマンド活用例
-### 本レポジトリを手元の環境に持ってきて、作業用のブランチに切り分けたい時
-
-```sh
-git clone https://github.com/matsuoinstitute/chatbot-demo
-git switch -c feature/xxx
-```
-
-xxxの部分は、このブランチでの主な作業内容を英語で書きましょう（例：新たにLangchainを導入したい→feature/add_langchainなど）
-
-### ローカルで作業した内容をリモートにpushしたい時
-
-```sh
-git add -u or {特定のファイル} or .
-git commit -m "作業内容"
-git push origin feature/xxx
-```
 
 
 # イシュー（issue）
@@ -149,3 +133,28 @@ GitHub Discussions は、リポジトリ内で意見交換やディスカッシ�
 5. ディスカッションを解決済みにする、ピン止めする、カテゴリを変更するなどの操作が可能です。
 
 Discussions は、オープンソースプロジェクトにおけるコミュニティ形成やユーザーサポートに役立ちます。質問や提案を気軽に投稿でき、開発者やユーザーが協力して課題を解決していくことができます。
+
+# 本課題でのGitの活用例
+## 1. 本レポジトリを手元の環境に持ってきて、作業用のブランチに切り分けたい時
+
+```sh
+git clone https://github.com/matsuoinstitute/chatbot-demo
+git switch -c feature/xxx
+```
+
+xxxの部分は、このブランチでの主な作業内容を英語で書きましょう（例：新たにLangchainを導入したい→feature/add_langchainなど）
+
+## 2. ローカルで作業した内容をリモートにpushしたい時
+
+```sh
+git add -u or {特定のファイル} or .
+git commit -m "作業内容"
+git push origin feature/xxx
+```
+
+「作業内容」は、このコミットでやったことが見た人に伝わるような内容にしましょう。
+
+参考記事：
+
+- [Gitのコミットメッセージの書き方｜Qiita](https://qiita.com/itosho/items/9565c6ad2ffc24c09364)
+- [Gitのコミットメッセージの書き方（2023年ver.）｜Zenn](https://zenn.dev/itosho/articles/git-commit-message-2023)
