@@ -2,6 +2,23 @@
 
 このページの最後に本課題の開発でのGitの使用例を載せているので、そちらもご覧ください。
 
+# Gitのインストール
+
+## Macの場合
+
+OSがMacの場合は、デフォルトでインストールされていることもあります。されていなくても、Macの場合は比較的簡単にインストールができます。
+
+> 参考記事
+> - [【macOS版】Homebrewを使ってgitをインストール｜Zenn](https://zenn.dev/inablog/articles/25f6ac101d0b45)
+
+## Windowsの場合
+
+Gitは、OSがWindowsの場合はデフォルトで入っていないことがほとんどだと思います。「インストーラをダウンロード→インストール→Gitの設定」という手順を踏んで、Git環境を用意しましょう。
+
+> 参考記事
+> - [Gitのインストール方法(Windows版)](https://qiita.com/T-H9703EnAc/items/4fbe6593d42f9a844b1c)
+> - [【Windows】Gitの環境構築をしよう！](https://prog-8.com/docs/git-env-win)
+
 # コマンド
 
 ## 1. MUSTで覚えておくべきコマンド
