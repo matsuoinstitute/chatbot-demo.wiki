@@ -11,7 +11,7 @@
 
 ---
 
-### A-2. 相談したら必ず結果を報告（重要度：高、難易度：低） [[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
+### A-2. 相談したら必ず結果を報告（重要度：高、難易度：低） [[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
 
 　何かしら相談したら、PMやメンバーが一緒に解決方法を考えてくれたり、すぐに詳細な回答をくれたりするかと思います。
 
@@ -21,7 +21,7 @@
 
 ---
 
-### A-3. スタンスを取る・積極的に議論する（重要度：高、難易度：高）[[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)[[5]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
+### A-3. スタンスを取る・積極的に議論する（重要度：高、難易度：高）[[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)[[2]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
 
 　クライアントの抱える問題解決などは解が無数にあり、プロジェクトメンバーは皆違う考え・ソリューションがあるはずです。
 
@@ -31,7 +31,7 @@
 
 ---
 
-### A-4. クライアントが抱える問題の解決では、「答え」がないことを意識（重要度：高、難易度：高） [[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)[[5]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
+### A-4. クライアントが抱える問題の解決では、「答え」がないことを意識（重要度：高、難易度：高） [[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)[[2]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
 
 　クライアントの抱える問題は複雑で、何をすればいいか、またそもそも何から解決すればいいかわからないまま相談されるケースがほとんどです。 
 
@@ -41,7 +41,7 @@
 
 ---
 
-### A-5. スライドは伝えたいメッセージを常に意識して作成（重要度：高、難易度：中） [[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)[[5]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
+### A-5. スライドは伝えたいメッセージを常に意識して作成（重要度：高、難易度：中） [[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)[[2]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
 
 　AIコンサルでは、パワポスライドを作る機会は頻繁にあります。週1で進捗報告スライドを作るプロジェクトも少なくありません。
 
@@ -62,7 +62,7 @@
 
 ---
 
-### A-6. 「クライアントの為に」の前に、「上司の為に」（重要度：中、難易度：中）[[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
+### A-6. 「クライアントの為に」の前に、「上司の為に」（重要度：中、難易度：中）[[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
 
 　プロジェクトではクライアントを第一に考えて日々のアウトプットを洗練させていきたいですが、入って間もないメンバーだと難しいこともあるかと思います。
 
@@ -72,7 +72,7 @@
 
 ---
 
-### A-7. 何事も2つ以上用意して比較（重要度：中、難易度：高） [[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)[[5]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
+### A-7. 何事も2つ以上用意して比較（重要度：中、難易度：高） [[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)[[2]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
 
 　前述のように、プロジェクトは1つの「答え」が存在せず、無数にソリューションがあります。その際に「存在しない答え」に近づいていくためには、比較をするしかありません。絶対的な答えがないため、想定的に答えに近づくしかないのです。
 
@@ -88,7 +88,7 @@
 
 ## B. クライアントミーティングでの心構え
 
-### B-1. 出席するからには何かしら発言する（重要度：高、難易度：高）[[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
+### B-1. 出席するからには何かしら発言する（重要度：高、難易度：高）[[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
 
 　クライアントとのミーティングに出席するからには、**頑張って何かしら発言**することを心がけましょう。クライアントからしたら、あなたは一人前のAIエンジニアであり、高い期待をされています。また、ミーティングの時間も報酬金が発生しています。
 
@@ -96,7 +96,7 @@
 
 ---
 
-### B-2. 議事録を積極的に取る（重要度：高、難易度：中） [[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
+### B-2. 議事録を積極的に取る（重要度：高、難易度：中） [[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
 
 　「発言しましょう」とは言ったものの、最初からプロジェクトを前進させる、中身のある発言をするのは難しいかと思います。
 
@@ -131,7 +131,7 @@
 
 ---
 
-### B-4. 質問回答ではまず論点に答える（重要度：高、難易度：中） [[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
+### B-4. 質問回答ではまず論点に答える（重要度：高、難易度：中） [[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
 
 　クライアントから今週の進捗に関しての質問をもらったら、要点を押さえた、非エンジニアでも理解できる回答をする必要があります。
 
@@ -163,7 +163,7 @@
 
 ---
 
-### B-5. 平常時よりテンションを少し上げる（重要度：中、難易度：中） [[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
+### B-5. 平常時よりテンションを少し上げる（重要度：中、難易度：中） [[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
 
 　経験の浅いエンジニアの場合、付加価値を出すのに苦戦することもあるかと思います。そのような場合に「僕なんて」といじけるのではなく、「未熟さ」を「チャーム」でカバーする技術を持っておきましょう。
 
@@ -188,7 +188,7 @@
 
 ---
 
-### C-2. ホウレンソウによって期待できる価値 [[4]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
+### C-2. ホウレンソウによって期待できる価値 [[1]](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
 
 　ホウレンソウを適切に行うことで、以下のようなことが期待できます。
 
@@ -235,7 +235,7 @@
 
 # 2. 新規事業を加速させる調査方法
 ## A. 新規事業と調査
-### A-1. 新規事業を生み出すステップ[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### A-1. 新規事業を生み出すステップ[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　新規事業を生み出すためには、「1. 気付く・思いつく」→「2. 練り上げる」→「3. 踏み出す」という3ステップが必要になります。また、各ステップで異なる”調査”が必要になります。
 
@@ -253,7 +253,7 @@
     
 ---
 
-### A-2. 新規事業における”調査”の使い分け[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### A-2. 新規事業における”調査”の使い分け[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　前述の通り、調査にも様々あり、フェーズによって使い分ける必要があります。
 
@@ -270,7 +270,7 @@
 →　**”口説く”ための調査**
 
 ## B. 浴びる調査
-### B-1. 浴びるべき情報とはどんなものか[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### B-1. 浴びるべき情報とはどんなものか[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　普段私たちは、共通言語としてのメディアに触れがちです（例えば、キー局の番組、ゴールデン帯の番組、バズっている漫画・アニメなど）。
 
@@ -278,7 +278,7 @@
 
 ---
 
-### B-2. 知識ベースを一気に高めよう（重要度：高、難易度：中）[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### B-2. 知識ベースを一気に高めよう（重要度：高、難易度：中）[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 もし自分・自社とは遠い領域に乗り出そうとする場合、以下のような方法で知識ベースを高めることが有効です。
 
@@ -299,7 +299,7 @@
 
 ---
 
-### B-3. 調べた後も考え続けよう（重要度：高、難易度：中）[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### B-3. 調べた後も考え続けよう（重要度：高、難易度：中）[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 調べたらそこで終わらず、仮説を作っていくこと、磨いていくことを目指して、「タテ・ヨコ・ナナメ」に思考を展開していきましょう。
 
@@ -316,7 +316,7 @@
         - What if？の思考
 
 ## C. 磨く調査
-### C-1. その領域のエキスパートに壁打ちしよう（重要度：高、難易度：中）[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### C-1. その領域のエキスパートに壁打ちしよう（重要度：高、難易度：中）[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　巨人の肩に乗ることで、健闘の速度と深度を上げましょう。その際、漠然と話を聞くのではなく、仮説のベースにある事実の成否判定・Not Yetの背景理解を行いましょう。
 
@@ -333,13 +333,13 @@
 
 ---
 
-### C-2. その領域の素人にインタビューしよう（重要度：高、難易度：中）[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### C-2. その領域の素人にインタビューしよう（重要度：高、難易度：中）[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　新規事業やサービスに関して磨けてきたら、”そもそも”を問うてくれる、Non-エキスパートと話をしましょう。様々な観点から自分の考えを見つめ直して、観点をフラットに保つことが大事です
 
 ---
 
-### C-3. 頭で考える前に足で考える（重要度：中、難易度：高）[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### C-3. 頭で考える前に足で考える（重要度：中、難易度：高）[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　磨くこと＝思考すること・分析することです。違う領域の文化を内部化するために、現場に行ってその空気を吸うことは大事です。
 
@@ -351,7 +351,7 @@
 　AI系のプロジェクトの場合はそこまで行動することは難しいかもしれませんが、関連領域のフリーで落ちているデータを入手→眺めたり分析してインサイトを得る、その領域の権威のブログを読み漁る、などは有効かもしれません。
 
 ## D. 口説く調査
-### D-1. 口説き基準の理解・設定を行おう（重要度：高、難易度：高）[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### D-1. 口説き基準の理解・設定を行おう（重要度：高、難易度：高）[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　調査の目的は、「製品・サービスをつくらせてもらうことを承認してもらう・邪魔しないでもらう」ことです。
 
@@ -370,13 +370,13 @@
 
 ---
 
-### D-2. アウトプットを先に握ろう（重要度：高、難易度：中）[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### D-2. アウトプットを先に握ろう（重要度：高、難易度：中）[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　調査をして、終わってからどうまとめるかを考えるようでは手遅れです。「どんなレポート・上申書が作れれば上司・組織が動くのか」を前提に、調査で”埋める”ように逆引きで動きましょう。
 
 ---
 
-### D-3. 浴びる・磨くを繰り返そう（重要度：高、難易度：中）[[6]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+### D-3. 浴びる・磨くを繰り返そう（重要度：高、難易度：中）[[3]](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
 
 　口説くことができなかったら、再び浴びるための調査・磨くための調査に戻りましょう。
 
@@ -384,7 +384,7 @@
 
 # 3. 論点整理・仮説思考
 ## A. 示唆
-### A-1. 示唆とは [[5]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
+### A-1. 示唆とは [[2]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
 
 　示唆とは、ファクトから言える事柄のことです。皆様には、ファクトから示唆を抽出するスキルをぜひ身につけていただきたいです。
 
@@ -394,7 +394,7 @@
 
 ---
 
-### A-2. 示唆ができるようになるためのTips [[5]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
+### A-2. 示唆ができるようになるためのTips [[2]](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
 
 　示唆を身につけるために、以下の2つを行うことがおすすめです
 
@@ -504,11 +504,11 @@
     - 両極端に振るTipsと近いですが、「そもそもChatGPTがなかったら？」「理想だけで言うと何？」のように、ゼロの状態から検討し直すことも有効です。
 
 # 参考記事
-- [4][[コンサルが「最初の3年間」で学ぶコト 知らないと一生後悔する99のスキルと5の挑戦](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
+- [1][[コンサルが「最初の3年間」で学ぶコト 知らないと一生後悔する99のスキルと5の挑戦](https://www.amazon.co.jp/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%8C%E3%80%8C%E6%9C%80%E5%88%9D%E3%81%AE3%E5%B9%B4%E9%96%93%E3%80%8D%E3%81%A7%E5%AD%A6%E3%81%B6%E3%82%B3%E3%83%88-%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A8%E4%B8%80%E7%94%9F%E5%BE%8C%E6%82%94%E3%81%99%E3%82%8B99%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%81%A85%E3%81%AE%E6%8C%91%E6%88%A6-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4802613989/ref=sr_1_1?crid=HW96PMQIV0H1&keywords=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88+3%E5%B9%B4%E7%9B%AE&qid=1701295045&sprefix=%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88%2Caps%2C177&sr=8-1)
     - コンサルが3年間で身につける思考・作法について、読みやすい「VS」形式で解説されている。松尾研の共同研究プロジェクトにもすぐ応用できる内容となっている。
 
-- [5][[「答えのないゲーム」を楽しむ 思考技術](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
+- [2][[「答えのないゲーム」を楽しむ 思考技術](https://www.amazon.co.jp/%E6%80%9D%E8%80%83%E3%81%AE%E6%8A%80%E8%A1%93-%E4%BB%AE-%E7%AD%94%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%88%A6%E3%81%84%E6%96%B9-%E9%AB%98%E6%9D%BE-%E6%99%BA%E5%8F%B2/dp/4408650005/ref=pd_sbs_sccl_2_5/356-9297094-5788729?pd_rd_w=Br2Cw&content-id=amzn1.sym.7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_p=7bf0010b-6231-46dd-bac2-8c279aa617ed&pf_rd_r=BE4N0DJTRHHSDKCGYJ0B&pd_rd_wg=snj55&pd_rd_r=7e90ec95-1c9b-4b34-96d4-bc5edbfa03e2&pd_rd_i=4408650005&psc=1)
     - 問題解決の思考について解説されている。「答えのないゲーム」である共同研究プロジェクトにおいて、どのようなプロセスで良い示唆・仮説を導き出すか、本を通して学べる。
 
-- [6][[新規事業を加速させるリサーチ術〜説得力を生み出すための情報収集方法とは〜](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
+- [3][[新規事業を加速させるリサーチ術〜説得力を生み出すための情報収集方法とは〜](https://speakerdeck.com/nozomi/research-tips-for-new-biz-creation)
     - 新規事業開発におけるリサーチ術について、BCGの戦略コンサルやスタートアップの執行役員を経て活躍する田中志さんが作成されたスライド
