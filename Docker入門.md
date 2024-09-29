@@ -189,11 +189,7 @@ services:
      - "5000:5000"
   redis:
     image: "redis:alpine"
-'''
-
-
-
-
+```
 
 # Docker Composeの基本コマンド
 
