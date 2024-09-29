@@ -188,7 +188,11 @@ services:
     ports:
      - "5000:5000"
   redis:
-    image: "redis:alpine"
+    image: "redis:alpine"'''
+
+
+
+
 
 # Docker Composeの基本コマンド
 
